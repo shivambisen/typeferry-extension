@@ -59,7 +59,7 @@ Note: Typeferry can't type into Chrome's own pages (chrome://) or the Chrome Web
 | Small promo tile (440×280) | `store/promo/small-tile-440x280.png` |
 | Marquee promo tile (1400×560, optional) | `store/promo/marquee-1400x560.png` |
 
-**Official URL:** none. **Homepage URL:** optional; the GitHub repo works if there is one. **Support URL:** optional, for example the repo's Issues page or a support email.
+**Official URL:** none. **Homepage URL:** https://github.com/shivambisen/typeferry-extension  **Support URL:** https://github.com/shivambisen/typeferry-extension/issues
 
 ## Privacy practices tab
 
@@ -89,7 +89,7 @@ Tick all three certifications:
 - I do not use or transfer user data for purposes that are unrelated to my item's single purpose
 - I do not use or transfer user data to determine creditworthiness or for lending purposes
 
-**Privacy policy URL:** the public URL where `store/privacy-policy.html` is hosted (see PUBLISHING.md).
+**Privacy policy URL:** https://shivambisen.github.io/typeferry-extension/store/privacy-policy.html
 
 ## Distribution tab
 

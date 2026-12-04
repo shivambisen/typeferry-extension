@@ -9,7 +9,7 @@ Everything to upload is in this repo:
 | Store icon | `store/store-icon-128.png` |
 | Screenshots (1280×800) | `store/screenshots/` |
 | Promo tiles | `store/promo/small-tile-440x280.png`, `store/promo/marquee-1400x560.png` |
-| Privacy policy page | `store/privacy-policy.html` (needs a public URL, see step 2) |
+| Privacy policy page | `store/privacy-policy.html`, live at https://shivambisen.github.io/typeferry-extension/store/privacy-policy.html |
 
 ## 1. Try it yourself first (2 minutes)
 
@@ -17,13 +17,12 @@ Everything to upload is in this repo:
 2. Click **Load unpacked** and pick the `extension/` folder.
 3. Pin Typeferry from the puzzle-piece menu. Open any page with a text box, click the Typeferry icon, paste some text into the panel, click into the text box, and press **Start typing**.
 
-## 2. Host the privacy policy
+## 2. Privacy policy
 
-The dashboard asks for a privacy policy URL. Any public URL serving `store/privacy-policy.html` works, for example:
+It's live on GitHub Pages, served from this repo's `main` branch:
+https://shivambisen.github.io/typeferry-extension/store/privacy-policy.html
 
-- **GitHub Pages:** push this repo to GitHub, then in Settings → Pages serve from the `main` branch. The URL will be `https://<user>.github.io/<repo>/store/privacy-policy.html`.
-- **Vercel / Netlify:** deploy the `store/` folder as a static site.
-- **Google Sites or a Google Doc** published to the web, with the same text.
+Pushing changes to `store/privacy-policy.html` on `main` updates it.
 
 ## 3. Register as a Chrome Web Store developer (one time, $5)
 
