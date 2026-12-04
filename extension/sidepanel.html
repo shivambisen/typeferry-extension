@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Typeferry</title>
+  <link rel="stylesheet" href="sidepanel.css" />
+</head>
+<body>
+  <header>
+    <img src="icons/icon48.png" width="28" height="28" alt="" />
+    <div>
+      <h1>Typeferry</h1>
+      <p class="sub">Types your text where paste is blocked</p>
+    </div>
+  </header>
+
+  <main>
+    <label class="field">
+      <span class="label-row"><span>Text to type</span><span id="count" class="muted">0 characters</span></span>
+      <textarea id="text" rows="9" spellcheck="false" placeholder="Paste or write the text here. Then click into the field on the page and press Start."></textarea>
+    </label>
+
+    <div class="controls">
+      <button id="start" class="primary" type="button">Start typing</button>
+      <button id="pause" type="button" disabled>Pause</button>
+      <button id="stop" type="button" disabled>Stop</button>
+    </div>
+
+    <div id="status" class="status" role="status" aria-live="polite">
+      <div class="bar"><div id="fill"></div></div>
+      <p id="msg">Click into a text field on the page, then press Start.</p>
+    </div>
+
+    <section class="settings">
+      <label class="field">
+        <span class="label-row"><span>Typing speed</span><span id="speedLabel" class="muted"></span></span>
+        <input id="speed" type="range" min="0" max="100" step="1" />
+        <span class="scale muted"><span>Slow</span><span>Fast</span></span>
+      </label>
+
+      <label class="check"><input id="jitter" type="checkbox" /> Human-like rhythm (small random pauses)</label>
+
+      <div class="grid">
+        <label class="field">
+          <span>Countdown</span>
+          <select id="countdown">
+            <option value="0">Off</option>
+            <option value="3">3 seconds</option>
+            <option value="5">5 seconds</option>
+            <option value="10">10 seconds</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Line breaks</span>
+          <select id="newline">
+            <option value="enter">Press Enter</option>
+            <option value="soft">Shift+Enter (soft break)</option>
+            <option value="space">Type a space</option>
+            <option value="skip">Leave out</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Tabs</span>
+          <select id="tab">
+            <option value="tab">Tab character</option>
+            <option value="2">2 spaces</option>
+            <option value="4">4 spaces</option>
+            <option value="skip">Leave out</option>
+          </select>
+        </label>
+      </div>
+
+      <p class="muted note">In code editors, Typeferry undoes the editor's auto-indent and auto-closed brackets so your text comes out exactly as written.</p>
+    </section>
+
+    <details class="help">
+      <summary>Tips</summary>
+      <ul>
+        <li>The countdown gives you time to click into the right spot on the page after pressing Start.</li>
+        <li>Press <kbd>Esc</kbd> on the page to stop at any time. Typing also pauses if you click out of the field.</li>
+        <li>Shortcut: <kbd id="sc">Alt+Shift+T</kbd> types the text above into the focused field without leaving the page. Press it again to pause or resume. Change it at <span class="mono">chrome://extensions/shortcuts</span>.</li>
+        <li>Switched tabs? Click the Typeferry toolbar icon once on the new tab so it's allowed to type there.</li>
+        <li>Your text is saved only in this browser. Nothing is sent anywhere.</li>
+      </ul>
+    </details>
+  </main>
+
+  <script type="module" src="sidepanel.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "typeferry-extension",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Typeferry Chrome extension: build, test and store assets",
+  "scripts": {
+    "test": "node test/e2e.mjs && node test/real-flow.mjs",
+    "assets": "node design/render-assets.mjs",
+    "package": "sh scripts/package.sh"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}
